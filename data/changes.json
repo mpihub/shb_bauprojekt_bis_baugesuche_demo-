@@ -3,6 +3,17 @@
     {
       "source_id": "emmen-bau",
       "municipality": "Emmen",
+      "detected_at": "2026-12-05T14:17:58+00:00",
+      "type": "content_changed",
+      "summary": "Seiten- oder Dokumentinhalt verändert; fachlich prüfen.",
+      "source_url": "https://www.emmen.ch/baugesuche",
+      "added_pdf_links": [],
+      "removed_pdf_links": [],
+      "requires_manual_review": true
+    },
+    {
+      "source_id": "emmen-bau",
+      "municipality": "Emmen",
       "detected_at": "2026-12-04T05:55:05+00:00",
       "type": "content_changed",
       "summary": "Seiten- oder Dokumentinhalt verändert; fachlich prüfen.",
@@ -848,6 +859,6 @@
     }
   ],
   "meta": {
-    "last_updated_at": "2026-12-04T05:55:09+00:00"
+    "last_updated_at": "2026-12-05T14:18:08+00:00"
   }
 }

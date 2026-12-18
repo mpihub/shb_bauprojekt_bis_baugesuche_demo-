@@ -1,6 +1,24 @@
 {
   "changes": [
     {
+      "source_id": "emmen-bzr",
+      "municipality": "Emmen",
+      "detected_at": "2026-12-18T11:16:01+00:00",
+      "type": "check_failed",
+      "summary": "Quelle nicht zuverlässig prüfbar: <urlopen error timed out>",
+      "source_url": "https://www.emmen.ch/gesetzessammlung/sammlung/307864",
+      "requires_manual_review": true
+    },
+    {
+      "source_id": "luzern-nutzung",
+      "municipality": "Luzern",
+      "detected_at": "2026-12-18T11:15:16+00:00",
+      "type": "check_failed",
+      "summary": "Quelle nicht zuverlässig prüfbar: <urlopen error timed out>",
+      "source_url": "https://www.stadtluzern.ch/dienstleistungeninformation/459",
+      "requires_manual_review": true
+    },
+    {
       "source_id": "emmen-bau",
       "municipality": "Emmen",
       "detected_at": "2026-12-17T11:39:24+00:00",
@@ -1076,6 +1094,6 @@
     }
   ],
   "meta": {
-    "last_updated_at": "2026-12-17T11:39:32+00:00"
+    "last_updated_at": "2026-12-18T11:16:34+00:00"
   }
 }
